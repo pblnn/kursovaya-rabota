@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AquaSystem</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header fade-in">
+      <div class="logo">
+        <img src="./img/лого.png" alt="Logo" id="ToHome2" />
+      </div>
+      <div class="right">
+        <span>+38 (068) 011 39 42</span>
+        <button class="btn" id="tgBtn">
+          <img src="./img/icons8-telegram-48.png" alt="Telegram" />
+        </button>
+      </div>
+    </header>
+
+    <div class="container">
+      <section class="form-section fade-up">
+        <h2>Связаться с нами</h2>
+        <div class="contact-box">
+          <p>Есть вопросы по оборудованию? Пишите нам напрямую:</p>
+          <div class="contact-links">
+            <a
+              href="https://t.me/kyoujiko"
+              target="_blank"
+              class="contact-item"
+            >
+              <img src="./img/icons8-telegram-48.png" alt="" /> Telegram
+            </a>
+            <a href="mailto:example@mail.com" class="contact-item">
+              📧 Email: info@aquasystem.com
+            </a>
+            <a href="tel:+380680113942" class="contact-item">
+              📞 +38 (068) 011 39 42
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="form-section fade-up">
+        <h2>Оставить отзыв</h2>
+        <form id="reviewForm" class="form-box">
+          <input type="text" id="name" placeholder="Ваше имя" required />
+          <input type="email" id="email" placeholder="Email" required />
+
+          <div class="rating-container">
+            <p>Ваша оценка:</p>
+            <div class="stars" id="starRating">
+              <span class="star" data-value="1">★</span>
+              <span class="star" data-value="2">★</span>
+              <span class="star" data-value="3">★</span>
+              <span class="star" data-value="4">★</span>
+              <span class="star" data-value="5">★</span>
+            </div>
+          </div>
+
+          <textarea id="text" placeholder="Ваш отзыв" required></textarea>
+          <button type="submit" class="btn">Отправить отзыв</button>
+        </form>
+      </section>
+    </div>
+    <script src="./js/formscript.js"></script>
+  </body>
+</html>
